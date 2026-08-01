@@ -1,0 +1,14 @@
+{
+  "name": "ECON 7300 Drills — Part II",
+  "short_name": "Drills II",
+  "start_url": "./Pt2_MemorizationDrills.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf7f0",
+  "theme_color": "#fbf7f0",
+  "icons": [
+    { "src": "./icon-pt2-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-pt2-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
